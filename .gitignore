@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Benchmark output
+run_data.json
+
+# Solver output files
+solution.json
+*.solution.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
